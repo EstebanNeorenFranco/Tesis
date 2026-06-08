@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tus colores de marca */
+  --color-brand-bg: #09090b;       
+  --color-brand-card: #18181b;     
+  --color-brand-border: #27272a;   
+  --color-brand-accent: #2563eb;   
+  --color-brand-accent-hover: #1d4ed8; 
+}
+
+html, body {
+  background-color: #09090b; 
+  color: #ffffff;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* 🎨 AQUÍ DEFINIMOS TUS BOTONES GLOBALES */
+@utility btn-primary {
+  background-color: var(--color-brand-accent);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem; /* El equivalente a px-6 py-3 */
+  border-radius: 0.75rem;   /* El equivalente a rounded-xl */
+  font-weight: 500;        /* El equivalente a font-medium */
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-duration: 150ms; /* El equivalente a transition-colors */
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background-color: var(--color-brand-accent-hover);
+  }
+
+  &:disabled {
+    background-color: #1e40af; /* Blue 800 para el estado cargando */
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+}
+
+/* ... todo lo que ya tenías antes ... */
+
+/* 📊 UTILIDADES PARA EL SIDEBAR */
+
+/* 1. El contenedor principal */
+@utility sidebar-container {
+  background-color: var(--color-brand-card);
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 1rem; /* p-4 */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms; /* duration-300 ease-in-out */
+}
+
+/* 2. Los links de navegación */
+@utility sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* space-x-4 */
+  padding: 0.75rem; /* p-3 */
+  border-radius: 0.75rem; /* rounded-xl */
+  transition-property: color, background-color;
+  transition-duration: 150ms;
+
+  &:hover {
+    background-color: var(--color-brand-border); /* Hover sutil con el color del borde */
+  }
+}
+
+/* 3. El avatar del usuario */
+@utility sidebar-avatar {
+  width: 2rem;  /* w-8 */
+  height: 2rem; /* h-8 */
+  border-radius: 9999px; /* rounded-full */
+  background-color: var(--color-brand-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700; /* font-bold */
+  font-size: 0.875rem; /* text-sm */
+  flex-shrink: 0; /* shrink-0 */
+  text-transform: uppercase;
+}

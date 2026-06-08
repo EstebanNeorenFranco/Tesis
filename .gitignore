@@ -1,0 +1,23 @@
+# Next.js / Frontend
+node_modules/
+.next/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python / Backend
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Bases de datos locales (SEGURIDAD)
+*.db
+*.sqlite3
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
