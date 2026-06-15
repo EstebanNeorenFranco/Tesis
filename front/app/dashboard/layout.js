@@ -32,10 +32,10 @@ export default async function DashboardLayout({ children }) {
   }
 
   return (
-    <div className="flex min-h-screen bg-zinc-950 text-white">
+    <div className="flex min-h-screen bg-brand-bg text-brand-text pl-20 ">
       {/* Pasamos el usuario verificado directamente al Sidebar */}
       <Sidebar user={user} />
-      <main className="flex-1 p-6 overflow-y-auto">
+      <main className="flex-1 overflow-y-auto">
         {children}
       </main>
     </div>
